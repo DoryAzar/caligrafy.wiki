@@ -1,3 +1,8 @@
+## Requirements
++ PHP > 7.0
++ A server already installed locally
++ mySql > 5.6
+
 ## Installation
 + Pull the code from github
 + create a .env file by copying the example `cp .env.example .env`
