@@ -6,7 +6,7 @@
 + make the folder `/public/uploads/` readable if you intend to allow uploads in your application. You will need to run the command `sudo chmod -R 777 /public/uploads`
 + You are good to go!
 
-## Understanding MVC Architecture
+# Understanding MVC Architecture
 
 This framework is based on an Model-View-Controller architecture that separates the concerns between back-end and front-end.
 Such an architecture relies on the following structures:
@@ -15,7 +15,7 @@ Such an architecture relies on the following structures:
 + **Controller**: The controller in an MVC architecture is the logic layer that is responsible of interfacing with the database and rendering the data that will be displayed in the View
 + **View**: The view is the front-end part that is responsible of displaying a user interface with the data that the controller passes on to it
 
-## Framework Fundamentals
+# Framework Fundamentals
 
 This framework relies on several foundational concepts that are worth spending time on. A good understand of those fundamental concepts will get you up and running quicker. We will use an online catalogue of books (like Amazon) as an example throughout this documentation.
 
@@ -41,7 +41,7 @@ Pivot tables (or many-to-many database tables) don't need to be created in the d
 + **Validation**: Input validation is key to any application. This framework integrates a third-party GUMP - a very solid library - to validate all types of inputs. The validation module is capable to do 2 things: 1) Validating inputs of all types based on easy-to-define  rules 2) Provide easy ways to filter data and format it based easy-to-define rules. You could learn more about GUMP [here](https://github.com/Wixel/GUMP)
 
 
-## File Structure
+# File Structure
 
 Understanding the framework file structure is key to understanding how to plan your development project.
 There are 5 main folders in the structure that you should be aware of:
