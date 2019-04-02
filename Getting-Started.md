@@ -6,7 +6,7 @@
 + make the folder `/public/uploads/` readable if you intend to allow uploads in your application. You will need to run the command `sudo chmod -R 777 /public/uploads`
 + You are good to go!
 
-## Understanding MVC Architecture
+## <a name="architecture">Understanding MVC Architecture
 
 This framework is based on an Model-View-Controller architecture that separates the concerns between back-end and front-end.
 Such an architecture relies on the following structures:
@@ -15,7 +15,7 @@ Such an architecture relies on the following structures:
 + **Controller**: The controller in an MVC architecture is the logic layer that is responsible of interfacing with the database and rendering the data that will be displayed in the View
 + **View**: The view is the front-end part that is responsible of displaying a user interface with the data that the controller passes on to it
 
-## Framework Fundamentals
+## <a name="fundamentals">Framework Fundamentals
 
 This framework relies on several foundational concepts that are worth spending time on. A good understand of those fundamental concepts will get you up and running quicker. We will use an online catalogue of books (like Amazon) as an example throughout this documentation.
 
