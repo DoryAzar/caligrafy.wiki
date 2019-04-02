@@ -57,5 +57,4 @@ There are 5 main folders in the structure that you should be aware of:
 5. */vendor*: The vendor folder contains all the third-party libraries that this framework depends on.
 
 
-<left>hello</left>
-<right>world</right>
+[Next Section: Learn about Routes]()
