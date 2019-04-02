@@ -1,8 +1,6 @@
-## Routing
-
 The very first thing that you need to do when building your application is structuring your URIs in a flexible and scalable way that is agnostic of how your application files are structured. This framework does it all for you. What you need to focus your effort on is planning where the URIs should go.
 
-### Defining Routes
+## Defining Routes
 A route file is provided for you `/application/config/routing/web.php`. This is where your routes should be defined. There are 4 route methods available
 ```php
 Route::get($uri, $callback);
@@ -11,7 +9,7 @@ Route::put($uri, $callback);
 Route::delete($uri, $callback);
 ```
 
-### "Hello World" Route
+## "Hello World" Route
 The most basic route provides a simple way to execute any method (through Closure) upon the definition of the route.
 ```php
 Route::get('helloworld', function() {
@@ -20,7 +18,7 @@ Route::get('helloworld', function() {
 ```
 You should be able to access it by navigating to `http://your-app/helloworld` in your browser. If you have not changed the name of the app folder `mvc` then you could use `http://localhost/mvc/helloworld`.
 
-### Routing with parameters
+## Routing with parameters
 It is not unusual to want to capture variables from the URI to act on them. For example if you want to access all the information on a specific book, you would want the URI to be `http://your-app/books/1` where `1` is the id of the book that you want.
 
 In order to do that with this framework you need to use `{variablename}` syntax:
