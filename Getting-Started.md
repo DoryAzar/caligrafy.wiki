@@ -59,4 +59,4 @@ There are 5 main folders in the structure that you should be aware of:
 
 ***
 
-<center>[Next Section: Learn about Routes]()</center>
+`[Next Section: Learn about Routes]()`
