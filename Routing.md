@@ -29,3 +29,19 @@ Route::get('books/{id}', function() {
 ```
 By doing so, any value that you put after `books/` will be captured and you will be able to use it in your code. So if you navigate to `http://your-app/books/1`, your code will be able to capture 1. Similarly, if you replace the one with another value, your code will be able to capture that value. Later you will learn how you can fetch this value in your code.
 
+## Controller Routing
+
+In an MVC structure, you most likely want to route to a controller to hand off the logic to a controller class that will handle executing that logic. In order to do this, you could define a route that will call the controller:
+```php
+Route::get('books', 'BookController');
+```
+This route will redirect all calls to `http://your-app/books` to the controller `BookController`. 
+
+You could also specify a specific method from the `BookController` to execute:
+```php
+Route::get('books', 'BookController@read');
+```
+This route would call the method `read` from `BookController`.
+Later on, you will learn how to create controllers.
+
+
