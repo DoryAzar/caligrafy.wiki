@@ -57,6 +57,6 @@ There are 5 main folders in the structure that you should be aware of:
 5. */vendor*: The vendor folder contains all the third-party libraries that this framework depends on.
 
 
-***
+<br/><br/>
 
 > [Next Section: Learn about Routes](https://github.com/DoryAzar/mvc/wiki/Routing)
