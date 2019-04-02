@@ -8,7 +8,7 @@ Route::post($uri, $callback);
 Route::put($uri, $callback);
 Route::delete($uri, $callback);
 ```
-Your first reaction might be that HTML `forms` do not support `PUT` and `DELETE`. True that and the framework is capable of doing that work for you. You can check [here] how it is done.
+Your first reaction might be that HTML `forms` do not support `PUT` and `DELETE`. True that and the framework is capable of doing that work for you. You can check [here](https://github.com/DoryAzar/mvc/wiki/Routing#htmlformmethods) how it is done.
 
 ## <a name='basicroute'></a>"Hello World" Route
 The most basic route provides a simple way to execute any method (through Closure) upon the definition of the route.
@@ -45,7 +45,7 @@ Route::get('books', 'BookController@read');
 This route would call the method `read` from `BookController`.
 Later on, you will learn how to create controllers.
 
-## <a name='htmlformroute'></a>HTML FORM PUT and DELETE
+## <a name='htmlformmethods'></a>HTMl Form Methods
 
 HTML forms do not support `PUT` and `DELETE`. The framework does this for you from the moment you include a hidden `_method` field in the form with a value of `PUT` or `DELETE`. This is called **method spoofing**.
 
