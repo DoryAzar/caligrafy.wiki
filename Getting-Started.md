@@ -59,4 +59,4 @@ There are 5 main folders in the structure that you should be aware of:
 
 ***
 
-> [Next Section: Learn about Routes]()
+> [Next Section: Learn about Routes](https://github.com/DoryAzar/mvc/wiki/Routing)
