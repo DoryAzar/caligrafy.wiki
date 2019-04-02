@@ -1,4 +1,4 @@
-## Requirements
+> ## Requirements
 + PHP > 7.0
 + A server already installed locally
 + mySql > 5.6
@@ -33,14 +33,14 @@ For example, if you are accessing  `http://example.com/books` from your browser,
 
 + **API & JSON**: This framework is relies on a REST-API fundamentals. Every route that is created could either be accessed from your HTML application or from an API Request. 
 
-+ **Models**: In this framework Models are meant to be an object representation of all objects/entities that define your application. In our example, books need to be represented by Book model. Every Model has a table associated to it in the database. Unlike other frameworks, this framework does not implicitely associate a Model with a table (like Laravel for example). Every Model needs to be explicitely associated with a table. That gives the flexibility of separating terminology concerns between database tables and their object representations in the framework. However, all the required table columns that have no default values need to be represented in the Model. 
++ **Models**: In this framework Models are meant to be an object representation of all objects/entities that define your application. In our example, books need to be represented by Book model. Every Model has a table associated to it in the database. Unlike other frameworks, this framework does not implicitly associate a Model with a table (like Laravel for example). Every Model needs to be explicitly associated with a table. That gives the flexibility of separating terminology concerns between database tables and their object representations in the framework. However, all the required table columns that have no default values need to be represented in the Model. 
 Pivot tables (or many-to-many database tables) don't need to be created in the database nor represented in the Model. This framework creates these tables from the moment a many-to-many relationship is defined between Models (more on this later).
 
 + **Relationships**: This framework supports one-to-one, one-to-many and many-to-many relationships between models in both directions. Each relationship is defined as part of the Model. For example, if books and publishers are two models in our example and one book has many publishers then the a one-to-one relationship needs to be defined in the Book Model (hasOne relationship). Similarly, the database needs to have a foreign key in the Book table that references the id in the Publisher table. For this to happen smoothly, a naming convention needs to be followed.
 
 + **Naming conventions**: This framework does not put constraints on the naming conventions as much as other frameworks. The only naming convention is around the table keys in the database.
     1. id: Every table must have `id` as its primary key no matter what the table name is. It is therefore recommended to avoid naming primary keys `book_id` or `bookId`. The primary key must always be `id` and cannot be overridden.
-    2. Foreign keys: the foreign keys in the database should be of the format `modelname_id`. Notice that the foreign key takes the name of the Model and NOT the name of the table in the database. The foreign keys name could be overriden if need be.
+    2. Foreign keys: the foreign keys in the database should be of the format `modelname_id`. Notice that the foreign key takes the name of the Model and NOT the name of the table in the database. The foreign keys name could be overridden if need be.
     3. Pivot table naming: the framework takes care of creating the pivot tables for your convenience. The pivot table will be named depending on which model the many-to-many (belongsToMany relationship) has been called from first.
 
 + **Validation**: Input validation is key to any application. This framework integrates a third-party GUMP - a very solid library - to validate all types of inputs. The validation module is capable to do 2 things: 1) Validating inputs of all types based on easy-to-define  rules 2) Provide easy ways to filter data and format it based easy-to-define rules. You could learn more about GUMP [here](https://github.com/Wixel/GUMP)
@@ -54,7 +54,7 @@ There are 5 main folders in the structure that you should be aware of:
 2. */framework*: This is the underlying code for the framework. For novice programmers, you will very rarely need to change anything in this folder. However, if you need to change the way the framework operates, then this is where it can be done.
 3. */public*: This is where your application client-side code should go. All your scripts, stylesheets and any other resource that needs to be publicly accessible will reside in this folder. For example, any javascript or css that you need to reference from your Views (residing in application) will need to be in the public folder. Similarly, if your application supports uploading files, all uploaded files will live in the `/public/uploads` folder.
 4. */tests*: This is the folder that you could use for unit testing. Any test logic that you need to create will reside in this folder.
-5. */vendor*: The vendor folder contains all the third-party libairies that this framework depends on.
+5. */vendor*: The vendor folder contains all the third-party libraries that this framework depends on.
 
 
 <left>hello</left>
