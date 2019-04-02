@@ -58,5 +58,5 @@ This can be achieved using regular HTML:
 Or, using Pug directives that will do it automatically for you:
 ```pug
 form(action="/books", method="POST")
-   =methodField('PUT')      
+    =methodField('PUT')      
 ```
