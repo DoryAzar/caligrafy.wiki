@@ -41,7 +41,7 @@ Pivot tables (or many-to-many database tables) don't need to be created in the d
 + **Validation**: Input validation is key to any application. This framework integrates a third-party GUMP - a very solid library - to validate all types of inputs. The validation module is capable to do 2 things: 1) Validating inputs of all types based on easy-to-define  rules 2) Provide easy ways to filter data and format it based easy-to-define rules. You could learn more about GUMP [here](https://github.com/Wixel/GUMP)
 
 
-## File Structure
+## <a name="filestructure"></a>File Structure
 
 Understanding the framework file structure is key to understanding how to plan your development project.
 There are 5 main folders in the structure that you should be aware of:
