@@ -60,3 +60,5 @@ Or, using Pug directives that will do it automatically for you:
 form(action="/books", method="POST")
     =methodField('PUT')      
 ```
+<br /><br />
+[Next Section: Learn about Requests](https://github.com/DoryAzar/mvc/wiki/Request)
