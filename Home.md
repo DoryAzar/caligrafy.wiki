@@ -18,7 +18,7 @@ We have created a rigorous documentation to help you understand the basics of th
     > + [Request Properties](https://github.com/DoryAzar/mvc/wiki/3.-Request#requestproperties)
     > + [Request Methods](https://github.com/DoryAzar/mvc/wiki/3.-Request#requestmethods)
 
-4. [Models]()
+4. [Models](https://github.com/DoryAzar/mvc/wiki/4.-Models)
     > + [Relational Databases](https://github.com/DoryAzar/mvc/wiki/4.-Models)
     > + [Model Fundamentals](https://github.com/DoryAzar/mvc/wiki/4.-Models#modelfundamentals)
     > + [Interfacing with the Model](https://github.com/DoryAzar/mvc/wiki/4.-Models#modelfundamentals)
