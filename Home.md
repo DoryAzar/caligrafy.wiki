@@ -40,7 +40,11 @@ We have created a rigorous documentation to help you understand the basics of th
     > + [Getting Started with Views](https://github.com/DoryAzar/mvc/wiki/7.-Views#viewsstartup)
     > + [Simple View](https://github.com/DoryAzar/mvc/wiki/7.-Views#simpleview)
     > + [View with parameters](https://github.com/DoryAzar/mvc/wiki/7.-Views#parameterview)
-8. [Controllers]()
-    > + WIP
+8. [Controllers](https://github.com/DoryAzar/mvc/wiki/8.-Controllers)
+    > + [Getting Started with Controllers](https://github.com/DoryAzar/mvc/wiki/8.-Controllers)
+    > + [Creating a Controller](https://github.com/DoryAzar/mvc/wiki/8.-Controllers#createcontroller)
+    > + [Routing to the Controller](https://github.com/DoryAzar/mvc/wiki/8.-Controllers#controllerrouting)
+    > + [Controller Context](https://github.com/DoryAzar/mvc/wiki/8.-Controllers#controllercontext)
+    > + [Controller Methods](https://github.com/DoryAzar/mvc/wiki/8.-Controllers#controllermethods)
 9. [Helpers, Forms & REST API]()
     > + WIP
