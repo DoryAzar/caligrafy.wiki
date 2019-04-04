@@ -33,3 +33,9 @@ We have created a rigorous documentation to help you understand the basics of th
     > + [Data Filtering](https://github.com/DoryAzar/mvc/wiki/6.-Validation#filter)
     > + [Validation & Filtering](https://github.com/DoryAzar/mvc/wiki/6.-Validation#validationandfiltering)
     > + [File Validation](https://github.com/DoryAzar/mvc/wiki/6.-Validation#filevalidation)
+7. [Views]()
+    > + WIP
+8. [Controllers]()
+    > + WIP
+9. [Helpers, Forms & REST API]()
+    > + WIP
