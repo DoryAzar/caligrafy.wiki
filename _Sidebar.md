@@ -1,3 +1,5 @@
+### Content
+
 1. [Getting Started](https://github.com/DoryAzar/mvc/wiki/1.-Getting-Started)
     > + [Installation](https://github.com/DoryAzar/mvc/wiki/1.-Getting-Started)
     > + [Understanding MVC architecture](https://github.com/DoryAzar/mvc/wiki/1.-Getting-Started#architecture)
@@ -31,3 +33,9 @@
     > + [Data Filtering](https://github.com/DoryAzar/mvc/wiki/6.-Validation#filter)
     > + [Validation & Filtering](https://github.com/DoryAzar/mvc/wiki/6.-Validation#validationandfiltering)
     > + [File Validation](https://github.com/DoryAzar/mvc/wiki/6.-Validation#filevalidation)
+7. [Views]()
+    > + WIP
+8. [Controllers]()
+    > + WIP
+9. [Helpers, Forms & REST API]()
+    > + WIP
