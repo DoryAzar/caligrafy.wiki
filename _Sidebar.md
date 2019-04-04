@@ -33,7 +33,7 @@
     > + [Data Filtering](https://github.com/DoryAzar/mvc/wiki/6.-Validation#filter)
     > + [Validation & Filtering](https://github.com/DoryAzar/mvc/wiki/6.-Validation#validationandfiltering)
     > + [File Validation](https://github.com/DoryAzar/mvc/wiki/6.-Validation#filevalidation)
-7. [Views]()
+7. [Views](https://github.com/DoryAzar/mvc/wiki/7.-Views)
     > + WIP
 8. [Controllers]()
     > + WIP
