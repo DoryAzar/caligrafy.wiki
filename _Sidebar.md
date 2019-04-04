@@ -1,3 +1,3 @@
 ### Resources
-+ [mySQL Documentation]()
++ [MySQL Documentation]()
 + [GUMP Documentation]()
