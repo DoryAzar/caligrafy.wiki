@@ -34,7 +34,12 @@
     > + [Validation & Filtering](https://github.com/DoryAzar/mvc/wiki/6.-Validation#validationandfiltering)
     > + [File Validation](https://github.com/DoryAzar/mvc/wiki/6.-Validation#filevalidation)
 7. [Views](https://github.com/DoryAzar/mvc/wiki/7.-Views)
-    > + WIP
+    > + [Introduction to Phug](https://github.com/DoryAzar/mvc/wiki/7.-Views#introduction)
+    > + [Pug Templates](https://github.com/DoryAzar/mvc/wiki/7.-Views#templates)
+    > + [Structure and Format](https://github.com/DoryAzar/mvc/wiki/7.-Views#structure)
+    > + [Getting Started with Views](https://github.com/DoryAzar/mvc/wiki/7.-Views#viewsstartup)
+    > + [Simple View](https://github.com/DoryAzar/mvc/wiki/7.-Views#simpleview)
+    > + [View with parameters](https://github.com/DoryAzar/mvc/wiki/7.-Views#parameterview)
 8. [Controllers]()
     > + WIP
 9. [Helpers, Forms & REST API]()
