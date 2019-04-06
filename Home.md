@@ -47,4 +47,6 @@ We have created a rigorous documentation to help you understand the basics of th
     > + [Controller Context](https://github.com/DoryAzar/mvc/wiki/8.-Controllers#controllercontext)
     > + [Controller Methods](https://github.com/DoryAzar/mvc/wiki/8.-Controllers#controllermethods)
 9. [Helpers, Forms & REST API](https://github.com/DoryAzar/mvc/wiki/9.-Helpers-,-Forms-&-REST-API)
-    > + WIP
+    > + [Helpers](https://github.com/DoryAzar/mvc/wiki/9.-Helpers-,-Forms-&-REST-API#helpers)
+    > + [HTML Forms](https://github.com/DoryAzar/mvc/wiki/9.-Helpers-,-Forms-&-REST-API#forms)
+    > + [REST API](https://github.com/DoryAzar/mvc/wiki/9.-Helpers-,-Forms-&-REST-API#restapi)
