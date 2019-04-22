@@ -1,3 +1,5 @@
+![Caligrafy](http://broadposter.com/public/uploads/08fc6d5af320f97c1f341b82.png)
+
 We have created a rigorous documentation to help you understand the basics of the framework and to get you started as quickly as possible
 
 1. [Getting Started](https://github.com/DoryAzar/mvc/wiki/1.-Getting-Started)
