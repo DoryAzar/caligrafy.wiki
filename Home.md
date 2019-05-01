@@ -52,3 +52,4 @@ We have created a rigorous documentation to help you understand the basics of th
     > + [Helpers](https://github.com/DoryAzar/mvc/wiki/9.-Helpers-,-Forms-&-REST-API#helpers)
     > + [HTML Forms](https://github.com/DoryAzar/mvc/wiki/9.-Helpers-,-Forms-&-REST-API#forms)
     > + [REST API](https://github.com/DoryAzar/mvc/wiki/9.-Helpers-,-Forms-&-REST-API#restapi)
+10. [Authentication](https://github.com/DoryAzar/mvc/wiki/9.1-Authentication)
