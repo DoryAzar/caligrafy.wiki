@@ -58,7 +58,7 @@
 ### Caligrafy and Vue.js
 
 1. [Understanding the flow of information]()
-2. [Understanding the Vue.js structure within Caligrafy]()
+2. [Understanding the structure]()
 3. [Routes]()
 3. [Requests]()
 4. [Forms]()
