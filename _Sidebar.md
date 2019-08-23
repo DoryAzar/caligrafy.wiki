@@ -57,9 +57,9 @@
 
 ### Caligrafy and Vue.js
 
-1. [Understanding the flow of information]()
-2. [Understanding the structure]()
-3. [Routes]()
-3. [Requests]()
-4. [Forms]()
-5. [Validations]()
+1. [Understanding the flow of information](https://github.com/DoryAzar/caligrafy/wiki/9.7-Understanding-the-flow-of-information)
+2. [Understanding structure](https://github.com/DoryAzar/caligrafy/wiki/9.7.1-Understanding-the-structure)
+3. [Routes](https://github.com/DoryAzar/caligrafy/wiki/9.7.2-Routes)
+3. [Requests](https://github.com/DoryAzar/caligrafy/wiki/9.7.3-Requests)
+4. [Forms](https://github.com/DoryAzar/caligrafy/wiki/9.7.4-Forms)
+5. [Validations](https://github.com/DoryAzar/caligrafy/wiki/9.7.5-Validations)
