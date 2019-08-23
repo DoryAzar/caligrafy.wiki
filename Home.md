@@ -59,6 +59,7 @@ We have created a rigorous documentation to help you understand the basics of th
 12. [Metadata & Rich Cards](https://github.com/DoryAzar/mvc/wiki/9.3-Metadata-&-Social-Rich-Cards)
 13. [Search Referencing and Analytics](https://github.com/DoryAzar/caligrafy/wiki/9.4-Search-Referencing-and-Analytics)
 
+
 ## Caligrafy and Vue.js
 
 Caligrafy is a modern MVC framework that leverages the powerful technologies that fuel each of the M (Model), the V (V) and the C (Controller). Vue.js is a modern and progressive Javascript framework that has been built from the  ground up just like Caligrafy. Vue.js empowers you to create powerful and sophisticated Views. 
