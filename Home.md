@@ -1,5 +1,7 @@
 ![Caligrafy](https://caligrafy.com/public/images/resources/banner_white.png)
 
+## Learning Caligrafy
+
 We have created a rigorous documentation to help you understand the basics of the framework and to get you started as quickly as possible
 
 1. [Getting Started](https://github.com/DoryAzar/mvc/wiki/1.-Getting-Started)
