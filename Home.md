@@ -63,7 +63,7 @@ We have created a rigorous documentation to help you understand the basics of th
 
 ## Caligrafy and Vue.js
 
-Caligrafy is a modern MVC framework that leverages the powerful technologies that fuel each of the M (Model), the V (V) and the C (Controller). Vue.js is a modern and progressive Javascript framework that has been built from the  ground up just like Caligrafy. Vue.js empowers you to create powerful and sophisticated Views. 
+Caligrafy is a modern MVC framework that leverages the powerful technologies that fuel each of the M (Model), the V (View) and the C (Controller). Vue.js is a modern and progressive Javascript framework that has been built from the  ground up just like Caligrafy. Vue.js empowers you to create powerful and sophisticated Views. 
 This framework integrates seamlessly with Vue.js to combine the best of PHP with the best of JS.
 
 1. [Understanding the flow of information](https://github.com/DoryAzar/caligrafy/wiki/9.7-Understanding-the-flow-of-information)
