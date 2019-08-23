@@ -67,7 +67,7 @@ Caligrafy is a modern MVC framework that leverages the powerful technologies tha
 This framework integrates seamlessly with Vue.js to combine the best of PHP with the best of JS.
 
 1. [Understanding the flow of information]()
-2. [Understanding the Vue.js structure within Caligrafy]()
+2. [Understanding structure]()
 3. [Routes]()
 3. [Requests]()
 4. [Forms]()
