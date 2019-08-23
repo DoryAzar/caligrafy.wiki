@@ -59,7 +59,7 @@ We have created a rigorous documentation to help you understand the basics of th
 12. [Metadata & Rich Cards](https://github.com/DoryAzar/mvc/wiki/9.3-Metadata-&-Social-Rich-Cards)
 13. [Search Referencing and Analytics](https://github.com/DoryAzar/caligrafy/wiki/9.4-Search-Referencing-and-Analytics)
 
-<br /><br/>
+<br />
 
 ## Caligrafy and Vue.js
 
