@@ -66,7 +66,5 @@
 
 ## AI in Caligrafy
 
-Caligrafy provides easy ways to include Artificial Intelligence and Machine Learning to offer features such as Bots, Face Detection and Recognition. 
-
 1. [Creating Bots with Watson]()
 2. [Face Detection and Recognition]()
