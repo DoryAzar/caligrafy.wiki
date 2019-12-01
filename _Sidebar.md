@@ -66,5 +66,5 @@
 
 ## AI in Caligrafy
 
-1. [Creating Bots with Watson]()
+1. [Creating Bots with Watson](https://github.com/DoryAzar/caligrafy/wiki/9.9.1-Creating-Bots-with-Watson)
 2. [Face Detection and Recognition](https://github.com/DoryAzar/caligrafy/wiki/9.9.2-Face-Detection-and-Face-Recognition)
