@@ -55,7 +55,7 @@
 12. [Metadata & Rich Cards](https://github.com/DoryAzar/mvc/wiki/9.3-Metadata-&-Social-Rich-Cards)
 13. [Search Referencing and Analytics](https://github.com/DoryAzar/caligrafy/wiki/9.4-Search-Referencing-and-Analytics)
 
-### Caligrafy and Vue.js
+### Caligrafy and Vue.js for learning purposes
 
 1. [Understanding the flow of information](https://github.com/DoryAzar/caligrafy/wiki/9.7-Understanding-the-flow-of-information)
 2. [Understanding structure](https://github.com/DoryAzar/caligrafy/wiki/9.7.1-Understanding-the-structure)
@@ -63,6 +63,14 @@
 3. [Requests](https://github.com/DoryAzar/caligrafy/wiki/9.7.3-Requests)
 4. [Forms](https://github.com/DoryAzar/caligrafy/wiki/9.7.4-Forms)
 5. [Validations](https://github.com/DoryAzar/caligrafy/wiki/9.7.5-Validations)
+
+### Caligrafy and Vue.js for large scale applications
+
+1. [Setting up the Vue application]()
+2. [Serving through Caligrafy]()
+3. [Single File Components]()
+4. [Single File Application]()
+5. [State Management]()
 
 ## AI in Caligrafy
 
