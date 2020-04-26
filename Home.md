@@ -66,12 +66,25 @@ We have created a rigorous documentation to help you understand the basics of th
 Caligrafy is a modern MVC framework that leverages the powerful technologies that fuel each of the M (Model), the V (View) and the C (Controller). Vue.js is a modern and progressive Javascript framework that has been built from the  ground up just like Caligrafy. Vue.js empowers you to create powerful and sophisticated Views. 
 This framework integrates seamlessly with Vue.js to combine the best of PHP with the best of JS.
 
+### For prototyping and learning purposes
+
+In this section, we cover the basics of a PHP developer could quickly use VueJS. 
+
 1. [Understanding the flow of information](https://github.com/DoryAzar/caligrafy/wiki/9.7-Understanding-the-flow-of-information)
 2. [Understanding structure](https://github.com/DoryAzar/caligrafy/wiki/9.7.1-Understanding-the-structure)
 3. [Routes](https://github.com/DoryAzar/caligrafy/wiki/9.7.2-Routes)
 3. [Requests](https://github.com/DoryAzar/caligrafy/wiki/9.7.3-Requests)
 4. [Forms](https://github.com/DoryAzar/caligrafy/wiki/9.7.4-Forms)
 5. [Validations](https://github.com/DoryAzar/caligrafy/wiki/9.7.5-Validations)
+
+### For large scale application purposes
+
+In order to build large scale applications using Vue, we need the ability to leverage the powerful capabilities of Vue such as Single File Application (SFA) and Single File Components (SFC). 
+
+1. [Setting up the Vue application]()
+2. [Serving through Caligrafy]()
+
+
 
 <br />
 
