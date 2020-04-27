@@ -67,10 +67,9 @@
 ### Caligrafy and Vue.js for large scale applications
 
 1. [Setting up the Vue application](https://github.com/DoryAzar/caligrafy/wiki/9.8.1---Setting-up-the-Vue-application)
-2. [Serving through Caligrafy]()
+2. [Routing for Single Page Applications](https://github.com/DoryAzar/caligrafy/wiki/9.8.2-Routing-for-Single-Page-Applications)
 3. [Single File Components]()
-4. [Single File Application]()
-5. [State Management]()
+4. [State Management]()
 
 ## AI in Caligrafy
 
