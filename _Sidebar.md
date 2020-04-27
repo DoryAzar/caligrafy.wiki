@@ -63,6 +63,7 @@
 3. [Requests](https://github.com/DoryAzar/caligrafy/wiki/9.7.3-Requests)
 4. [Forms](https://github.com/DoryAzar/caligrafy/wiki/9.7.4-Forms)
 5. [Validations](https://github.com/DoryAzar/caligrafy/wiki/9.7.5-Validations)
+6. [Components](https://github.com/DoryAzar/caligrafy/wiki/9.7.6-Components)
 
 ### Caligrafy and Vue.js for large scale applications
 
